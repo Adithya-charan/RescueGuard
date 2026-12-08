@@ -113,7 +113,7 @@ Wire format and rules: [protocol/rescuelink_v1.md](protocol/rescuelink_v1.md).
 ## 🧱 Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph APP["📱 One Android app"]
         UI["Citizen · Rescue · Command"]
         DB[("Room<br/>on the phone")]
