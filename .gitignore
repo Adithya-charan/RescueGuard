@@ -1,0 +1,39 @@
+# secrets - never commit
+.env
+**/.env
+*.keystore
+*.jks
+**/local.properties
+
+# build output
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.idea/
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+*.apk
+
+# local database backups
+backups/
+
+# downloaded tools (cloudflared for scripts/start_public.ps1)
+.tools/
+
+# settings for one computer, written by `python -m app.keys` (see authority.properties.example)
+android/authority.properties
+
+# crash and run logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# app builds go to GitHub Releases, not into the source
+dist/
+
+# the competition deck stays local until the team decides to publish it
+presentation/
+
+# compiled copies made by the editor
+android/**/bin/

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RescueGrid mark: a shield (protection) holding a rescue cross, with signal arcs (mesh). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#175CD3" android:pathData="M30,4H78C92,4 104,16 104,30V78C104,92 92,104 78,104H30C16,104 4,92 4,78V30C4,16 16,4 30,4Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M54,30L76,38V55C76,70 66.5,80.5 54,85C41.5,80.5 32,70 32,55V38Z" />
+    <path android:fillColor="#D92D20" android:pathData="M49.5,44H58.5V52.5H67V61.5H58.5V70H49.5V61.5H41V52.5H49.5Z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M40,24C48,18 60,18 68,24" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M33,16C45,7 63,7 75,16" />
+</vector>

@@ -1,0 +1,10 @@
+# Copy to authority.properties, or let the server write it for you:
+#   cd backend
+#   .venv\Scripts\python.exe -m app.keys
+# Public values only. Both are built into the APK.
+
+# Public half of your server's signing key (base64). Without it the app cannot verify responders.
+AUTHORITY_PUBLIC_KEY=
+
+# Where the app looks for your server. It can also be changed inside the app.
+API_BASE_URL=http://127.0.0.1:8010/

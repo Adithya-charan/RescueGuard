@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEBUG BUILDS ONLY. Lets a test phone reach a development server on the same Wi-Fi over plain http,
+  because Android cannot express "private addresses" here. The app itself still refuses plain http to
+  anything that is not on a private network (see isPrivateHost in Api.kt). Release builds use the
+  strict file in src/main.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">RescueGrid AI</string>
+    <string name="tagline">See the unseen. Predict the danger. Rescue smarter.</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="choose_language">Choose your language</string>
+    <string name="continue_label">Continue</string>
+    <string name="your_name">Your name (optional)</string>
+    <string name="your_phone">Mobile number (optional)</string>
+    <string name="guest_note">No account is needed. Name and number are not verified.</string>
+
+    <string name="sos_button">Request emergency help</string>
+    <string name="sos_hint">One tap to start. Details are optional.</string>
+    <string name="sos_title">Emergency help</string>
+    <string name="sos_send">Send help request</string>
+    <string name="sos_what">What do you need?</string>
+    <string name="cat_trapped">Trapped</string>
+    <string name="cat_medical">Medical</string>
+    <string name="cat_injured">Injured</string>
+    <string name="cat_transport">Transport</string>
+    <string name="cat_food">Food / water</string>
+    <string name="cat_other">Other</string>
+    <string name="people_count">Number of people</string>
+    <string name="landmark">Landmark or description</string>
+    <string name="note">Short note</string>
+    <string name="attach_location">Attach my location</string>
+    <string name="location_unknown">Location unknown. Add a landmark.</string>
+    <string name="location_ready">Location attached (±%1$d m)</string>
+    <string name="location_searching">Finding your location…</string>
+
+    <string name="public_title">No verified rescue team is known yet</string>
+    <string name="public_body">This request cannot be encrypted. Anyone relaying it, including nearby phones, can read the category, people count, note and any location. Your name and number will not be included.</string>
+    <string name="send_anyway">Send anyway</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="status_saved">Saved on this phone — waiting for a nearby phone or internet</string>
+    <string name="status_relayed">Received by %1$d nearby phone(s) — not yet by a rescue team</string>
+    <string name="status_recipient">Received by a rescue team (%1$s)</string>
+    <string name="status_cloud">Received by the control room</string>
+    <string name="status_expired">Expired. Send again if you still need help.</string>
+    <string name="status_cancelled">You cancelled this request. Phones that are out of reach may still show it.</string>
+    <string name="my_requests">My requests</string>
+    <string name="cancel_request">Cancel request</string>
+    <string name="not_dispatch">Not an official emergency service. If you can call, dial your local emergency number.</string>
+    <string name="emergency_call">Open phone dialer</string>
+
+    <string name="safe_button">I\'m safe</string>
+    <string name="safe_sent">Your “I\'m safe” message was saved and will be shared nearby.</string>
+    <string name="safe_text">I am safe.</string>
+
+    <string name="alerts">Alerts</string>
+    <string name="no_alerts">No alerts received. This does not mean there is no danger.</string>
+    <string name="verified_official">Official (verified)</string>
+    <string name="verified_field">Field update (verified responder)</string>
+    <string name="unverified">Community (unverified)</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="expired">Expired</string>
+    <string name="read_aloud">Read aloud</string>
+
+    <string name="weather">Weather &amp; river</string>
+    <string name="shelters">Shelters &amp; hospitals</string>
+    <string name="world_events">World disasters</string>
+    <string name="settings">Settings</string>
+
+    <string name="online">Internet</string>
+    <string name="offline">No internet</string>
+    <string name="mesh_off">Bluetooth mesh off</string>
+    <string name="mesh_searching">Mesh on — searching</string>
+    <string name="mesh_peers">Mesh: %1$d phone(s) linked</string>
+    <string name="turn_on_mesh">Turn on Bluetooth mesh</string>
+    <string name="mesh_explain">Messages hop phone to phone between people using this app, without internet. Reach depends on who is nearby.</string>
+    <string name="mesh_channel">Bluetooth mesh</string>
+    <string name="mesh_running">Bluetooth mesh is on</string>
+    <string name="mesh_disclaimer">Relays messages to nearby app users. Not a dispatch service.</string>
+    <string name="stop">Stop</string>
+    <string name="urgent_channel">Alerts and SOS</string>
+    <string name="nearby_message">Nearby message</string>
+    <string name="write_message">Message people nearby</string>
+    <string name="send">Send</string>
+    <string name="public_chat_note">Messages here can be read by anyone nearby. Do not share private details.</string>
+
+    <string name="save">Save</string>
+    <string name="search_place">Search any place</string>
+    <string name="my_location">My location</string>
+    <string name="download_area">Save area offline</string>
+    <string name="refresh">Refresh</string>
+    <string name="open_directions">Directions</string>
+</resources>
